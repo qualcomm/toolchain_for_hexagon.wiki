@@ -32,3 +32,8 @@ To run qemu-system-hexagon on Windows, you will need to install some dependencie
 
 Done! You should now be able to open CMD or PowerShell and run `qemu-system-hexagon.exe --help`:
 <img src="https://github.com/quic/toolchain_for_hexagon/assets/122885593/57709036-f1d7-449e-abf7-7c66bb0ceac4">
+
+## Troubleshooting
+
+- If you get the following error when trying to install the libs with pacman:
+`error: failed to synchronize all databases (unable to lock database)`, it means another pacman instance is running or it was running but ended abruptly, in which case you can run `rm -f /var/lib/pacman/db.lck` in a msys2 shell and retry the installation.
