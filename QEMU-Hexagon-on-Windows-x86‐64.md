@@ -37,3 +37,7 @@ Done! You should now be able to open CMD or PowerShell and run `qemu-system-hexa
 
 - If you get the following error when trying to install the libs with pacman:
 `error: failed to synchronize all databases (unable to lock database)`, it means another pacman instance is running or it was running but ended abruptly, in which case you can run `rm -f /var/lib/pacman/db.lck` in a msys2 shell and retry the installation.
+
+- If you see an error like `error: failed retrieving file 'ucrt64.db' from  mirror.msys2.org: SSL certificate problem: self-signed certificate in certificate chain` in a company network, that is likely because your company has a custom TLS CA certificate that prevents pacman from verifying the connections. MinGW has instructions on how to fix that at: [https://www.msys2.org/docs/faq/#how-can-i-make-msys2pacman-trust-my-companys-custom-tls-ca-certificate](https://www.msys2.org/docs/faq/#how-can-i-make-msys2pacman-trust-my-companys-custom-tls-ca-certificate).
+
+https://www.msys2.org/docs/faq/#how-can-i-make-msys2pacman-trust-my-companys-custom-tls-ca-certificate
