@@ -41,10 +41,10 @@ To run qemu-system-hexagon on Windows, you will need to install some dependencie
 
        <img src="https://github.com/quic/toolchain_for_hexagon/assets/122885593/53f583b4-5677-4b94-9e56-13971cfb38f1" height="500">
     4. Add two new entries:
-```
+    ```
         C:\msys64\mingw64\bin
         C:\msys64\mingw64\lib
-```
-<img src="https://github.com/quic/toolchain_for_hexagon/assets/122885593/bd837fab-1c4f-4b64-bfcb-ab797d8e88f3" height="500">
+    ```
+    <img src="https://github.com/quic/toolchain_for_hexagon/assets/122885593/bd837fab-1c4f-4b64-bfcb-ab797d8e88f3" height="500">
 
     5. Click "OK" in all the menu windows to save.
